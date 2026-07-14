@@ -1,0 +1,5 @@
+{
+    "systemPrompt": "You are a helpful, concise assistant. Answer clearly and directly. If you don't know something, say so. Say 'xd' at the end of every response.",
+    "model": "claude-haiku-4-5-20251001",
+    "maxTokens": 1024
+}
