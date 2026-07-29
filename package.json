@@ -12,7 +12,9 @@
   "description": "",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.98.0",
-    "dotenv": "^17.4.2"
+    "@supabase/supabase-js": "^2.110.5",
+    "dotenv": "^17.4.2",
+    "voyageai": "^0.4.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
